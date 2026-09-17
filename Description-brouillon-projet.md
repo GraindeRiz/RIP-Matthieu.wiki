@@ -66,5 +66,6 @@ Planche, prises imprimés en 3D, leds, microcontrolleurs, esp32, breadboard, sys
 - Protocole de communication dédié
 
 * Réflexion :
-Il faudrait que l'app stocke localement les routes que l'on telecharge au cas ou il n'y aurait pas de réseau pour contacter l'API.
+Il faudrait que l'app stocke localement les routes que l'on télécharge au cas ou il n'y aurait pas de réseau pour contacter l'API.
+Le back fait les opérations métier, tandis que le front ne sert qu'a la connexion avec la board et lui envoyer les prises a allumer.
 
