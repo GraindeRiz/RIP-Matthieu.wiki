@@ -43,7 +43,7 @@ Planche, prises imprimés en 3D, leds, microcontrolleurs, esp32, breadboard, sys
 
 * Stack : 
 
-Backend
+> Backend
 - Node.js
 - NestJS ou Express
 - TypeScript
@@ -51,7 +51,7 @@ Backend
 - Prisma
 - PostgreSQL
 - JWT / OAuth pour l'authentification
-Mobile
+> Mobile
 - React Native
 - Expo
 - TypeScript
@@ -59,7 +59,7 @@ Mobile
 - Gestion d'état : Zustand / Redux Toolkit
 - Base locale : SQLite / AsyncStorage selon les besoins
 - Communication avec l'ESP32 : Bluetooth Low Energy
-ESP32
+> ESP32
 - C/C++
 - ESP-IDF ou Arduino Framework
 - BLE
