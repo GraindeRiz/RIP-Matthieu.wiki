@@ -41,3 +41,27 @@ Planche, prises imprimés en 3D, leds, microcontrolleurs, esp32, breadboard, sys
 9. Communication BLE          
 10. Conversion route → LEDs  
 
+* Stack : 
+
+Backend
+- Node.js
+- NestJS ou Express
+- TypeScript
+- REST API
+- Prisma
+- PostgreSQL
+- JWT / OAuth pour l'authentification
+Mobile
+- React Native
+- Expo
+- TypeScript
+- Navigation React Navigation
+- Gestion d'état : Zustand / Redux Toolkit
+- Base locale : SQLite / AsyncStorage selon les besoins
+- Communication avec l'ESP32 : Bluetooth Low Energy
+ESP32
+- C/C++
+- ESP-IDF ou Arduino Framework
+- BLE
+- Protocole de communication dédié
+
