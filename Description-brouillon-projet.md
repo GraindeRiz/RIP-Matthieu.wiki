@@ -65,3 +65,6 @@ Planche, prises imprimés en 3D, leds, microcontrolleurs, esp32, breadboard, sys
 - BLE
 - Protocole de communication dédié
 
+* Réflexion :
+Il faudrait que l'app stocke localement les routes que l'on telecharge au cas ou il n'y aurait pas de réseau pour contacter l'API.
+
