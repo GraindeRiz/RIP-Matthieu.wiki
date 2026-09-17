@@ -7,6 +7,7 @@ Description du projet :
 Une planche avec des prises d'escalades vissées fusionnées avec des LEDs afin de  pouvoir modifier les prises allumées ou non ? 
 Les leds suivantes ne s'allument que si la prise précédente est tenue, on ne voit pas toutes les prises éclairées constamment.
 Utilisation que des mains pour réussir les parcours.
+La planche pourrait être évolutive et permettre d'en connecter d'autres pour étendre la surface d'entrainement.
 Le but est de pouvoir créer une communauté et de pouvoir choisir les difficultés du blocs choisis.
 
 
@@ -69,3 +70,20 @@ Planche, prises imprimés en 3D, leds, microcontrolleurs, esp32, breadboard, sys
 Il faudrait que l'app stocke localement les routes que l'on télécharge au cas ou il n'y aurait pas de réseau pour contacter l'API.
 Le back fait les opérations métier, tandis que le front ne sert qu'a la connexion avec la board et lui envoyer les prises a allumer.
 
+# Electronique :
+
+* Architecture : 
+   * Un seul micro-controlleur qui est relié a des leds qui sont intégré directement dans la board. La prise viendrait se fixer par dessus et aurait un trou au milieu pour laisser passer la lumière.
+
+   * Chaque prise serait indépendante de la board et pourrait être fixée ou l'on veut avec sa propre led dedans.
+
+* Matos : 
+
+eps32 (modele avec wifi et bluetooth), cables, leds multi couleurs, breadboard, batterie ? 
+<img width="794" height="454" alt="image" src="https://github.com/user-attachments/assets/f703f7bc-8951-4cef-82dd-0d5931622964" />
+
+
+
+
+
+ 
