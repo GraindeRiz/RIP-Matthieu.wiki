@@ -1,12 +1,8 @@
-J'ai demandé a l'ia de structurer mes idées pour l'infrastructure complète du projet : la plupart des technologies utilisées ont été vues en cours et sont les plus adaptées.
-
-IL va falloir se renseigner un peu plus sur react native pour les apps mobile.
-Il faut aussi regarder niveau déploiement si on peut deployer sur un vps ou si c'est mieux de le déployer chez moi pour y intégrer une partie réseau, parce que actuellement nous n'avons pas de réseau dans le projet.
-
+Il va falloir se renseigner un peu plus sur react native pour les apps mobile.
+Déploiement sur un vps.
 Et pour l'envoie en production de l'app mobile, voir si on doit la publier sur l'AppStore/androidStore.
 
 
-# Ebauche faite avec l'ia : 
 # Architecture technique & stratégie de développement
 
 ## 1. Vue d'ensemble
@@ -108,7 +104,6 @@ Le backend gérera notamment :
 - Boards enregistrées
 - Routes / parcours
 - Difficultés
-- Sessions d'entraînement
 - Tentatives
 - Statistiques
 - Historique
@@ -242,7 +237,6 @@ L'ESP32 sera responsable de :
 
 - Communication BLE
 - Réception des commandes
-- Parsing du protocole
 - Gestion de l'état de la board
 - Gestion des LEDs
 - Communication avec le LED Controller
@@ -375,9 +369,6 @@ VPS
 
 Un reverse proxy sera placé devant les services.
 
-Technologies possibles :
-
-- Nginx
 - Traefik
 
 Il sera responsable notamment de :
