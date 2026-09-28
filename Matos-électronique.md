@@ -24,6 +24,7 @@ Imprimées en 3D (PETG), adaptées pour accueillir :
 
 https://www.printables.com/model/1631375-low-poly-climbing-holds-for-kids-or-beginners
 https://www.printables.com/model/912746-climbing-starter-kit
+https://www.printables.com/model/204532-climbing-hold-1
 
 
 Exemples (vérifier que la licence autorise la modification) :
