@@ -10,6 +10,10 @@ Les données sont envoyées en Bluetooth à une appli mobile.
 
 ---
 
+
+<img width="1145" height="1374" alt="ChatGPT Image 28 sept  2026, 08_53_46" src="https://github.com/user-attachments/assets/6032f9ea-61a7-495c-9f4d-80fa86c37286" />
+
+
 ## 1. Matériel
 
 ### Prises
