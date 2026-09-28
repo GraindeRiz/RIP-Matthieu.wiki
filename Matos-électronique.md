@@ -22,6 +22,9 @@ Imprimées en 3D (PETG), adaptées pour accueillir :
 - une électrode en ruban cuivre, 1–3 mm sous la zone de préhension
 - une rondelle M10 noyée pendant l'impression (le cuivre passe dessous)
 
+https://www.printables.com/model/1631375-low-poly-climbing-holds-for-kids-or-beginners
+
+
 Exemples (vérifier que la licence autorise la modification) :
 - The Full Send Set (https://www.printables.com/model/701175-the-full-send-set-100-climbing-holds)
 - Incuts Small & Mid (https://www.myminifactory.com/object/3d-print-rock-climbing-hold-small-mid-incut-15570)
