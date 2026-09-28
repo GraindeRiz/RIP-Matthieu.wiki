@@ -23,6 +23,7 @@ Imprimées en 3D (PETG), adaptées pour accueillir :
 - une rondelle M10 noyée pendant l'impression (le cuivre passe dessous)
 
 https://www.printables.com/model/1631375-low-poly-climbing-holds-for-kids-or-beginners
+https://www.printables.com/model/912746-climbing-starter-kit
 
 
 Exemples (vérifier que la licence autorise la modification) :
